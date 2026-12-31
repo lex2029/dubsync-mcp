@@ -34,10 +34,10 @@ OAuth 2.1 with PKCE (S256) and dynamic client registration, so there is no clien
 what the connection may do on the consent screen, and you can revoke it at any time at
 https://dubsync.me/settings/developer.
 
-**ChatGPT.** Where your plan and workspace allow custom apps (developer mode may need to be on): open
-Settings → Apps, create a new app or connector, enter `https://dubsync.me/mcp`, choose OAuth and sign in
-to DubSync. Menu names differ between plans and change often; the step that matters is "add a custom MCP
-server with OAuth".
+**ChatGPT.** DubSync is in the ChatGPT app directory. Open the
+[DubSync app](https://chatgpt.com/plugins/plugin_asdk_app_6b037a5db0a081919c00902acbbf273b), connect your
+DubSync account, then attach a video or audio file and name the language. ChatGPT shows how many dubbing
+seconds the dub uses, and nothing starts until you confirm.
 
 **Claude (claude.ai and Claude Desktop, paid plans).** Settings → Connectors → **Add custom connector**,
 name it DubSync, URL `https://dubsync.me/mcp`, then **Connect** and allow access in DubSync.
